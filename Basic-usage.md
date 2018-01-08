@@ -30,6 +30,7 @@ In an asynchronous approach, the application constantly schedules communication 
 pollData enables an asynchronous communication transfer, and will only execute the callback function once it receives the status of the adapter. As with the readData function, you may use a custom function as the callback.
 
 ```javascript
+// This function will only be called once.
 gca.pollData(adapter,function(data) {
        console.log(gca.objectData(data))
 });
