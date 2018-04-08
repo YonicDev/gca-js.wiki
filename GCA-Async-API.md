@@ -60,10 +60,10 @@ One of the two built-in callback functions in gca-js.
 
 Processes the data obtained in a formatted object form.
 
-* Returns a JavaScript object.
+* Returns an array of 4 Controller objects. Each one corresponds to one of the four ports of the adapter, and contains the status the GameCube controller was when the data was sent to the computer.
 
-## checkRumble(adapter,data)
-Sends a rumble command to the adapter to toggle the rumble on all controllers of the adapter.
+## checkRumble(adapter,controllers)
+Sends a rumble command to the adapter to toggle the rumble on all controllers of the adapter if the property `rumble` is set to true in a Controller object.
 
 * Returns an array indicating the state of rumble if succesful
 * Returns any other value associated with the libusb API otherwise.
