@@ -80,6 +80,4 @@ Returns a list of 37 bytes in binary strings about the adapter's current state (
 Returns a list of the 37 bytes received in a UInt8Array.
 
 ## object(data: Buffer)
-Processes the data obtained to an array of 4 ControllerStatus objects, one for each port.
-
-* Returns an array of 4 Controller objects. Each one corresponds to one of the four ports of the adapter, and contains the status the GameCube controller was when the data was sent to the computer.
+Processes the data obtained to an array of 4 ControllerStatus objects, one for each port. Each one corresponds to one of the four ports of the adapter, and contains the input status the GameCube controller was in when the data was sent to the computer.
