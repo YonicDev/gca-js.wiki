@@ -44,7 +44,7 @@ These built-in functions allow processing the input data received from the adapt
 ## raw(data:Buffer)
 Returns a copy of the data buffer.
 
-## binary(data: Buffer)
+## binary(data: string[37])
 Returns a list of 37 bytes in binary strings about the adapter's current state (9 status bytes * 4 ports + 1 header byte = 37 bytes) The list contains the following information (using LSB 0 bit numbering). Multiply the byte number by the port number you want to use to get the element of the list that contains the same information for said port):
 
 * Byte 0: GameCube Adapter header
